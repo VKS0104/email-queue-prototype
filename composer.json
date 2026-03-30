@@ -1,0 +1,12 @@
+{
+    "name": "vedkumar/email-queue-prototype",
+    "description": "Async email delivery system with retry and monitoring — GSoC prototype for CDLI",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "classmap": ["src/"]
+    }
+}
